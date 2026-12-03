@@ -16,15 +16,34 @@ MediQ gives patients a clean mobile experience to find a clinic, pick a doctor, 
 
 ## 📸 Screenshots
 
-<!-- Put images in docs/screenshots/ and update the filenames below. -->
+<table align="center">
+  <tr>
+    <td align="center"><b>Home</b></td>
+    <td align="center"><b>Clinics</b></td>
+    <td align="center"><b>Doctors</b></td>
+  </tr>
+  <tr>
+    <td><img src="MAD/Medibook_home.png" width="220"></td>
+    <td><img src="MAD/Medibook_clinic.png" width="220"></td>
+    <td><img src="MAD/Medibook_doctor.png" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Booking</b></td>
+    <td align="center"><b>My Appointments</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><img src="MAD/Medibook_booking.png" width="220"></td>
+    <td><img src="MAD/Medibook_appointment.png" width="220"></td>
+    <td></td>
+  </tr>
+</table>
 
-| Home | Clinics | Doctors |
-|:---:|:---:|:---:|
-| ![Home](MAD/Medibook_home.png) | ![Clinics](MAD/Medibook_clinic.png) | ![Doctors](MAD/Medibook_doctor.png) |
+### User Flow
 
-| Booking | My Appointments | User Flow |
-|:---:|:---:|:---:|
-| ![Booking](MAD/Medibook_booking.png) | ![Appointments](MAD/Medibook_appointment.png) | ![Flowchart](MAD/Medibook_flowchart.png) |
+<p align="center">
+  <img src="MAD/Medibook_flowchart.png" width="700">
+</p>
 
 ---
 
