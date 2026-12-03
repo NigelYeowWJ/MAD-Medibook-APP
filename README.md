@@ -35,7 +35,7 @@ MediQ gives patients a clean mobile experience to find a clinic, pick a doctor, 
   <tr>
     <td><img src="MAD/Medibook_booking.png" width="220"></td>
     <td><img src="MAD/Medibook_appointment.png" width="220"></td>
-    <td></td>
+    <td><img src="MAD/Medibook_login.png" width="220"></td>
   </tr>
 </table>
 
