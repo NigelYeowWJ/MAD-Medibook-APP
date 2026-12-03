@@ -30,6 +30,7 @@ MediQ gives patients a clean mobile experience to find a clinic, pick a doctor, 
   <tr>
     <td align="center"><b>Booking</b></td>
     <td align="center"><b>My Appointments</b></td>
+    <td align="center"><b>Login</b></td>
     <td></td>
   </tr>
   <tr>
